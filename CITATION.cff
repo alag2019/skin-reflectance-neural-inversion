@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this repository."
+title: "Neural network inversion of skin reflectance"
+type: software
+authors:
+  - family-names: "Alagappan"
+    given-names: "Gandhi"
+references:
+  - type: article
+    authors:
+      - family-names: "Xu"
+        given-names: "Z. Y."
+      - family-names: "Low"
+        given-names: "S. A."
+      - family-names: "Anjana"
+        given-names: "R."
+      - family-names: "Olivo"
+        given-names: "M."
+      - family-names: "Alagappan"
+        given-names: "G."
+    title: "In-silico models of Skin – A Review"
+    journal: "Nature Computational Science"
+    status: in-preparation
